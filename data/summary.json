@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T09:11:13.945Z",
+  "generated": "2026-12-16T18:53:34.714Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -17,67 +17,22 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-15T09:11:13.945Z",
-      "to": "2026-12-16T09:11:13.945Z",
+      "from": "2026-12-15T18:53:34.714Z",
+      "to": "2026-12-16T18:53:34.714Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 7,
-        "clicks": 3,
+        "views": 8,
+        "clicks": 1,
         "links": 0,
-        "visitors": 4,
+        "visitors": 7,
         "signups": 1,
         "days": 2,
-        "medianPagesPerVisit": 2,
-        "medianDepth": 57,
-        "medianSecs": 19
+        "medianPagesPerVisit": 1,
+        "medianDepth": 56,
+        "medianSecs": 8
       },
       "series": [
-        {
-          "t": "2026-12-15T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T13:00:00.000Z",
-          "views": 3,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-15T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-15T19:00:00.000Z",
           "views": 0,
@@ -152,31 +107,80 @@
           "t": "2026-12-16T09:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-16T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T12:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-16T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T17:00:00.000Z",
+          "views": 2,
+          "visitors": 2
+        },
+        {
+          "t": "2026-12-16T18:00:00.000Z",
+          "views": 1,
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "key": "/",
           "n": 5,
-          "visitors": 4,
-          "depth": 20,
-          "secs": 19,
+          "visitors": 5,
+          "depth": 56,
+          "secs": 6,
           "measured": 5
         },
         {
           "key": "/about.html",
           "n": 2,
           "visitors": 2,
-          "depth": 79,
-          "secs": 215,
-          "measured": 2
+          "depth": 57,
+          "secs": 8,
+          "measured": 1
+        },
+        {
+          "key": "/reading.html",
+          "n": 1,
+          "visitors": 1,
+          "depth": 20,
+          "secs": 32,
+          "measured": 1
         }
       ],
       "journeys": [
-        {
-          "key": "/ → /about.html → /",
-          "n": 1
-        },
         {
           "key": "/ → /about.html",
           "n": 1
@@ -185,27 +189,39 @@
       "entries": [
         {
           "key": "/",
-          "n": 4
-        }
-      ],
-      "exits": [
+          "n": 5
+        },
         {
-          "key": "/",
-          "n": 3
+          "key": "/reading.html",
+          "n": 1
         },
         {
           "key": "/about.html",
           "n": 1
         }
       ],
+      "exits": [
+        {
+          "key": "/",
+          "n": 4
+        },
+        {
+          "key": "/about.html",
+          "n": 2
+        },
+        {
+          "key": "/reading.html",
+          "n": 1
+        }
+      ],
       "sources": [
         {
-          "key": "internal",
+          "key": "search",
           "n": 3
         },
         {
-          "key": "search",
-          "n": 2
+          "key": "internal",
+          "n": 3
         },
         {
           "key": "direct",
@@ -223,7 +239,7 @@
         },
         {
           "key": "google.com",
-          "n": 1
+          "n": 2
         },
         {
           "key": "mail.google.com",
@@ -239,6 +255,10 @@
         {
           "key": "US",
           "n": 7
+        },
+        {
+          "key": "JP",
+          "n": 1
         }
       ],
       "cities": [
@@ -257,6 +277,10 @@
         {
           "key": "San Mateo, California",
           "n": 1
+        },
+        {
+          "key": "Tokyo, Tokyo",
+          "n": 1
         }
       ],
       "devices": [
@@ -266,27 +290,35 @@
         },
         {
           "key": "desktop",
-          "n": 3
+          "n": 4
         }
       ],
       "browsers": [
         {
           "key": "Safari",
-          "n": 6
+          "n": 5
         },
         {
           "key": "Chrome",
-          "n": 1
+          "n": 3
         }
       ],
       "systems": [
         {
           "key": "iOS",
-          "n": 4
+          "n": 3
         },
         {
           "key": "macOS",
           "n": 3
+        },
+        {
+          "key": "Android",
+          "n": 1
+        },
+        {
+          "key": "Windows",
+          "n": 1
         }
       ],
       "signupsBySource": [
@@ -305,10 +337,6 @@
       "internalLinks": [
         {
           "key": "https://schooledthemusical.com/about.html",
-          "n": 2
-        },
-        {
-          "key": "https://schooledthemusical.com/index.html#about",
           "n": 1
         }
       ],
@@ -322,26 +350,26 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-09T09:11:13.945Z",
-      "to": "2026-12-16T09:11:13.945Z",
+      "from": "2026-12-09T18:53:34.714Z",
+      "to": "2026-12-16T18:53:34.714Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 92,
+        "views": 89,
         "clicks": 47,
         "links": 4,
-        "visitors": 55,
+        "visitors": 51,
         "signups": 1,
         "days": 8,
         "medianPagesPerVisit": 1,
-        "medianDepth": 41,
-        "medianSecs": 11
+        "medianDepth": 49,
+        "medianSecs": 9
       },
       "series": [
         {
           "d": "2026-12-09",
-          "views": 26,
-          "visitors": 15
+          "views": 19,
+          "visitors": 8
         },
         {
           "d": "2026-12-10",
@@ -375,22 +403,22 @@
         },
         {
           "d": "2026-12-16",
-          "views": 3,
-          "visitors": 2
+          "views": 7,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 55,
-          "visitors": 46,
-          "depth": 32,
-          "secs": 12,
-          "measured": 44
+          "n": 50,
+          "visitors": 41,
+          "depth": 41,
+          "secs": 11,
+          "measured": 43
         },
         {
           "key": "/about.html",
-          "n": 11,
+          "n": 12,
           "visitors": 11,
           "depth": 57,
           "secs": 8,
@@ -422,11 +450,11 @@
         },
         {
           "key": "/reading.html",
-          "n": 1,
-          "visitors": 1,
-          "depth": 100,
-          "secs": 18,
-          "measured": 1
+          "n": 2,
+          "visitors": 2,
+          "depth": 60,
+          "secs": 25,
+          "measured": 2
         },
         {
           "key": "/vision.html",
@@ -486,7 +514,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 46
+          "n": 41
         },
         {
           "key": "/about.html",
@@ -497,22 +525,22 @@
           "n": 2
         },
         {
+          "key": "/reading.html",
+          "n": 2
+        },
+        {
           "key": "/casting.html",
           "n": 1
         },
         {
           "key": "/dispatches.html",
           "n": 1
-        },
-        {
-          "key": "/reading.html",
-          "n": 1
         }
       ],
       "exits": [
         {
           "key": "/",
-          "n": 40
+          "n": 35
         },
         {
           "key": "/about.html",
@@ -523,44 +551,44 @@
           "n": 6
         },
         {
-          "key": "/casting.html",
-          "n": 1
+          "key": "/reading.html",
+          "n": 2
         },
         {
-          "key": "/reading.html",
+          "key": "/casting.html",
           "n": 1
         }
       ],
       "sources": [
         {
-          "key": "direct",
-          "n": 41
+          "key": "internal",
+          "n": 36
         },
         {
-          "key": "internal",
-          "n": 34
+          "key": "direct",
+          "n": 35
         },
         {
           "key": "search",
-          "n": 11
+          "n": 13
         },
         {
           "key": "referral",
-          "n": 6
+          "n": 5
         }
       ],
       "referrers": [
         {
           "key": "schooledthemusical.com",
-          "n": 34
+          "n": 36
         },
         {
           "key": "google.com",
-          "n": 9
+          "n": 11
         },
         {
           "key": "peternilsson.us",
-          "n": 4
+          "n": 3
         },
         {
           "key": "educatorsnotebook.com",
@@ -575,7 +603,11 @@
       "countries": [
         {
           "key": "US",
-          "n": 92
+          "n": 88
+        },
+        {
+          "key": "JP",
+          "n": 1
         }
       ],
       "cities": [
@@ -585,7 +617,7 @@
         },
         {
           "key": "New York City, New York",
-          "n": 13
+          "n": 15
         },
         {
           "key": "Nashville, Tennessee",
@@ -593,11 +625,7 @@
         },
         {
           "key": "Boston, Massachusetts",
-          "n": 9
-        },
-        {
-          "key": "Council Bluffs, Iowa",
-          "n": 5
+          "n": 8
         },
         {
           "key": "Arlington, Massachusetts",
@@ -616,6 +644,10 @@
           "n": 2
         },
         {
+          "key": "Council Bluffs, Iowa",
+          "n": 2
+        },
+        {
           "key": "Raleigh, North Carolina",
           "n": 2
         },
@@ -626,14 +658,6 @@
         {
           "key": "Philadelphia, Pennsylvania",
           "n": 2
-        },
-        {
-          "key": "Concord, New Hampshire",
-          "n": 1
-        },
-        {
-          "key": "Ashburn, Virginia",
-          "n": 1
         },
         {
           "key": "Franklin, Wisconsin",
@@ -658,22 +682,30 @@
         {
           "key": "Moses Lake, Washington",
           "n": 1
+        },
+        {
+          "key": "Neenah, Wisconsin",
+          "n": 1
+        },
+        {
+          "key": "San Diego, California",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 67
+          "n": 63
         },
         {
           "key": "mobile",
-          "n": 25
+          "n": 26
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 43
+          "n": 40
         },
         {
           "key": "Safari",
@@ -695,7 +727,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 34
+          "n": 30
         },
         {
           "key": "Windows",
@@ -703,18 +735,18 @@
         },
         {
           "key": "iOS",
-          "n": 23
+          "n": 24
         },
         {
           "key": "Other",
           "n": 4
         },
         {
-          "key": "Android",
+          "key": "Linux",
           "n": 2
         },
         {
-          "key": "Linux",
+          "key": "Android",
           "n": 2
         }
       ],
@@ -812,26 +844,26 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-16T09:11:13.945Z",
-      "to": "2026-12-16T09:11:13.945Z",
+      "from": "2026-11-16T18:53:34.714Z",
+      "to": "2026-12-16T18:53:34.714Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 789,
-        "clicks": 305,
-        "links": 27,
-        "visitors": 529,
+        "views": 756,
+        "clicks": 288,
+        "links": 26,
+        "visitors": 508,
         "signups": 1,
         "days": 31,
         "medianPagesPerVisit": 1,
-        "medianDepth": 46,
+        "medianDepth": 43,
         "medianSecs": 12
       },
       "series": [
         {
           "d": "2026-11-16",
-          "views": 51,
-          "visitors": 34
+          "views": 14,
+          "visitors": 9
         },
         {
           "d": "2026-11-17",
@@ -980,56 +1012,56 @@
         },
         {
           "d": "2026-12-16",
-          "views": 3,
-          "visitors": 2
+          "views": 7,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 384,
-          "visitors": 346,
-          "depth": 41,
+          "n": 371,
+          "visitors": 335,
+          "depth": 40,
           "secs": 12,
-          "measured": 311
+          "measured": 300
         },
         {
           "key": "/casting.html",
-          "n": 165,
-          "visitors": 156,
-          "depth": 85,
-          "secs": 11,
-          "measured": 132
+          "n": 149,
+          "visitors": 142,
+          "depth": 84,
+          "secs": 10,
+          "measured": 120
         },
         {
           "key": "/about.html",
-          "n": 92,
-          "visitors": 82,
-          "depth": 63,
-          "secs": 12,
-          "measured": 84
+          "n": 91,
+          "visitors": 80,
+          "depth": 64,
+          "secs": 13,
+          "measured": 82
         },
         {
           "key": "/history.html",
-          "n": 71,
-          "visitors": 70,
+          "n": 69,
+          "visitors": 68,
           "depth": 34,
-          "secs": 15,
-          "measured": 58
+          "secs": 16,
+          "measured": 56
         },
         {
           "key": "/dispatches.html",
-          "n": 46,
-          "visitors": 40,
+          "n": 45,
+          "visitors": 39,
           "depth": 14,
           "secs": 9,
-          "measured": 44
+          "measured": 43
         },
         {
           "key": "/reading.html",
           "n": 23,
           "visitors": 22,
-          "depth": 19,
+          "depth": 20,
           "secs": 7,
           "measured": 21
         },
@@ -1053,7 +1085,7 @@
         },
         {
           "key": "/ → /casting.html",
-          "n": 5
+          "n": 4
         },
         {
           "key": "/ → /history.html",
@@ -1066,10 +1098,6 @@
         {
           "key": "/ → /about.html → /",
           "n": 3
-        },
-        {
-          "key": "/casting.html → /",
-          "n": 2
         },
         {
           "key": "/ → /about.html → /casting.html → /reading.html",
@@ -1092,38 +1120,42 @@
           "n": 2
         },
         {
-          "key": "/casting.html → / → /history.html → /casting.html",
-          "n": 1
-        },
-        {
-          "key": "/ → /about.html → /casting.html → /reading.html → /dispatches.html → /casting.html",
-          "n": 1
-        },
-        {
           "key": "/casting.html → /about.html → /",
+          "n": 1
+        },
+        {
+          "key": "/ → /dispatches.html → /reading.html",
+          "n": 1
+        },
+        {
+          "key": "/casting.html → /about.html",
+          "n": 1
+        },
+        {
+          "key": "/ → /dispatches.html → /history.html → /",
           "n": 1
         }
       ],
       "entries": [
         {
           "key": "/",
-          "n": 337
+          "n": 329
         },
         {
           "key": "/casting.html",
-          "n": 115
+          "n": 103
         },
         {
           "key": "/history.html",
-          "n": 39
+          "n": 38
         },
         {
           "key": "/about.html",
-          "n": 28
+          "n": 27
         },
         {
           "key": "/reading.html",
-          "n": 5
+          "n": 6
         },
         {
           "key": "/dispatches.html",
@@ -1137,23 +1169,23 @@
       "exits": [
         {
           "key": "/",
-          "n": 276
+          "n": 268
         },
         {
           "key": "/casting.html",
-          "n": 123
+          "n": 111
         },
         {
           "key": "/history.html",
-          "n": 58
+          "n": 57
         },
         {
           "key": "/about.html",
-          "n": 48
+          "n": 47
         },
         {
           "key": "/reading.html",
-          "n": 13
+          "n": 14
         },
         {
           "key": "/dispatches.html",
@@ -1167,19 +1199,19 @@
       "sources": [
         {
           "key": "direct",
-          "n": 403
+          "n": 386
         },
         {
           "key": "internal",
-          "n": 268
+          "n": 254
         },
         {
           "key": "search",
-          "n": 99
+          "n": 98
         },
         {
           "key": "referral",
-          "n": 18
+          "n": 17
         },
         {
           "key": "social",
@@ -1189,15 +1221,15 @@
       "referrers": [
         {
           "key": "schooledthemusical.com",
-          "n": 268
+          "n": 254
         },
         {
           "key": "google.com",
-          "n": 90
+          "n": 89
         },
         {
           "key": "peternilsson.us",
-          "n": 14
+          "n": 13
         },
         {
           "key": "mail.google.com",
@@ -1236,7 +1268,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 776
+          "n": 742
         },
         {
           "key": "DE",
@@ -1265,16 +1297,20 @@
         {
           "key": "TW",
           "n": 1
+        },
+        {
+          "key": "JP",
+          "n": 1
         }
       ],
       "cities": [
         {
           "key": "Boston, Massachusetts",
-          "n": 196
+          "n": 177
         },
         {
           "key": "New York City, New York",
-          "n": 88
+          "n": 81
         },
         {
           "key": "Las Vegas, Nevada",
@@ -1282,11 +1318,11 @@
         },
         {
           "key": "Yonkers, New York",
-          "n": 28
+          "n": 25
         },
         {
           "key": "San Jose, California",
-          "n": 16
+          "n": 15
         },
         {
           "key": "Council Bluffs, Iowa",
@@ -1298,7 +1334,7 @@
         },
         {
           "key": "Watertown, Massachusetts",
-          "n": 14
+          "n": 13
         },
         {
           "key": "Ashburn, Virginia",
@@ -1313,11 +1349,11 @@
           "n": 12
         },
         {
-          "key": "Pittsburgh, Pennsylvania",
-          "n": 11
+          "key": "Westborough, Massachusetts",
+          "n": 10
         },
         {
-          "key": "Westborough, Massachusetts",
+          "key": "Pittsburgh, Pennsylvania",
           "n": 10
         },
         {
@@ -1327,10 +1363,6 @@
         {
           "key": "Malden, Massachusetts",
           "n": 9
-        },
-        {
-          "key": "Azusa, California",
-          "n": 8
         },
         {
           "key": "Springfield, Massachusetts",
@@ -1347,16 +1379,20 @@
         {
           "key": "Cambridge, Massachusetts",
           "n": 7
+        },
+        {
+          "key": "Bridgeport, Connecticut",
+          "n": 7
         }
       ],
       "devices": [
         {
           "key": "mobile",
-          "n": 425
+          "n": 399
         },
         {
           "key": "desktop",
-          "n": 362
+          "n": 355
         },
         {
           "key": "tablet",
@@ -1366,7 +1402,7 @@
       "browsers": [
         {
           "key": "Safari",
-          "n": 432
+          "n": 399
         },
         {
           "key": "Chrome",
@@ -1392,19 +1428,19 @@
       "systems": [
         {
           "key": "iOS",
-          "n": 394
+          "n": 367
         },
         {
           "key": "macOS",
-          "n": 186
+          "n": 178
         },
         {
           "key": "Windows",
-          "n": 150
+          "n": 151
         },
         {
           "key": "Android",
-          "n": 33
+          "n": 34
         },
         {
           "key": "Other",
@@ -1430,7 +1466,7 @@
       "links": [
         {
           "key": "https://www.rebeccaaparicio.com/",
-          "n": 10
+          "n": 9
         },
         {
           "key": "https://www.jordenamirmusic.com/",
@@ -1460,27 +1496,27 @@
       "internalLinks": [
         {
           "key": "https://schooledthemusical.com/about.html",
-          "n": 61
+          "n": 59
         },
         {
           "key": "https://schooledthemusical.com/casting.html",
-          "n": 49
+          "n": 43
         },
         {
           "key": "https://schooledthemusical.com/index.html#about",
-          "n": 31
+          "n": 27
         },
         {
           "key": "https://schooledthemusical.com/dispatches.html",
-          "n": 25
+          "n": 24
         },
         {
           "key": "https://schooledthemusical.com/history.html",
-          "n": 23
+          "n": 22
         },
         {
           "key": "https://schooledthemusical.com/reading.html",
-          "n": 19
+          "n": 18
         },
         {
           "key": "https://schooledthemusical.com/history.html#pittsburgh-2026",
@@ -1507,10 +1543,6 @@
           "n": 7
         },
         {
-          "key": "https://schooledthemusical.com/casting.html#boston-2026",
-          "n": 2
-        },
-        {
           "key": "https://schooledthemusical.com/dispatches.html#top",
           "n": 2
         },
@@ -1529,6 +1561,10 @@
         {
           "key": "https://schooledthemusical.com/dispatches.html#update-3",
           "n": 1
+        },
+        {
+          "key": "https://schooledthemusical.com/casting.html#boston-2026",
+          "n": 1
         }
       ],
       "dataCenter": {
@@ -1541,15 +1577,15 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-16T09:11:13.945Z",
-      "to": "2026-12-16T09:11:13.945Z",
+      "from": "2025-12-16T18:53:34.714Z",
+      "to": "2026-12-16T18:53:34.714Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 3741,
+        "views": 3745,
         "clicks": 1485,
         "links": 228,
-        "visitors": 2467,
+        "visitors": 2470,
         "signups": 5,
         "days": 120,
         "medianPagesPerVisit": 1,
@@ -2154,18 +2190,18 @@
         },
         {
           "d": "2026-12-16",
-          "views": 3,
-          "visitors": 2
+          "views": 7,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 1465,
-          "visitors": 1306,
+          "n": 1467,
+          "visitors": 1308,
           "depth": 42,
           "secs": 12,
-          "measured": 1272
+          "measured": 1275
         },
         {
           "key": "/casting.html",
@@ -2177,7 +2213,7 @@
         },
         {
           "key": "/about.html",
-          "n": 370,
+          "n": 371,
           "visitors": 318,
           "depth": 71,
           "secs": 14,
@@ -2201,11 +2237,11 @@
         },
         {
           "key": "/reading.html",
-          "n": 134,
-          "visitors": 118,
+          "n": 135,
+          "visitors": 119,
           "depth": 32,
           "secs": 10,
-          "measured": 124
+          "measured": 125
         },
         {
           "key": "/casting",
@@ -2289,7 +2325,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 1228
+          "n": 1230
         },
         {
           "key": "/casting.html",
@@ -2313,7 +2349,7 @@
         },
         {
           "key": "/reading.html",
-          "n": 27
+          "n": 28
         },
         {
           "key": "/vision.html",
@@ -2323,7 +2359,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 1021
+          "n": 1023
         },
         {
           "key": "/casting.html",
@@ -2347,7 +2383,7 @@
         },
         {
           "key": "/reading.html",
-          "n": 61
+          "n": 62
         },
         {
           "key": "/vision.html",
@@ -2361,11 +2397,11 @@
         },
         {
           "key": "internal",
-          "n": 1279
+          "n": 1281
         },
         {
           "key": "search",
-          "n": 377
+          "n": 379
         },
         {
           "key": "social",
@@ -2383,11 +2419,11 @@
       "referrers": [
         {
           "key": "schooledthemusical.com",
-          "n": 1279
+          "n": 1281
         },
         {
           "key": "google.com",
-          "n": 339
+          "n": 341
         },
         {
           "key": "facebook.com",
@@ -2471,7 +2507,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 3639
+          "n": 3642
         },
         {
           "key": "CA",
@@ -2498,11 +2534,11 @@
           "n": 7
         },
         {
-          "key": "GB",
-          "n": 4
+          "key": "JP",
+          "n": 5
         },
         {
-          "key": "JP",
+          "key": "GB",
           "n": 4
         },
         {
@@ -2565,7 +2601,7 @@
         },
         {
           "key": "New York City, New York",
-          "n": 274
+          "n": 277
         },
         {
           "key": "Yonkers, New York",
@@ -2635,11 +2671,11 @@
       "devices": [
         {
           "key": "mobile",
-          "n": 2096
+          "n": 2099
         },
         {
           "key": "desktop",
-          "n": 1617
+          "n": 1618
         },
         {
           "key": "tablet",
@@ -2649,11 +2685,11 @@
       "browsers": [
         {
           "key": "Safari",
-          "n": 2217
+          "n": 2219
         },
         {
           "key": "Chrome",
-          "n": 1372
+          "n": 1374
         },
         {
           "key": "Other",
@@ -2675,7 +2711,7 @@
       "systems": [
         {
           "key": "iOS",
-          "n": 1982
+          "n": 1984
         },
         {
           "key": "macOS",
@@ -2683,11 +2719,11 @@
         },
         {
           "key": "Windows",
-          "n": 693
+          "n": 694
         },
         {
           "key": "Android",
-          "n": 134
+          "n": 135
         },
         {
           "key": "Other",
@@ -2921,14 +2957,14 @@
       "label": "All time",
       "short": "All",
       "from": "2026-08-19T00:29:19.264Z",
-      "to": "2026-12-16T09:11:13.945Z",
+      "to": "2026-12-16T18:53:34.714Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 3741,
+        "views": 3745,
         "clicks": 1485,
         "links": 228,
-        "visitors": 2467,
+        "visitors": 2470,
         "signups": 5,
         "days": 120,
         "medianPagesPerVisit": 1,
@@ -3533,18 +3569,18 @@
         },
         {
           "d": "2026-12-16",
-          "views": 3,
-          "visitors": 2
+          "views": 7,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 1465,
-          "visitors": 1306,
+          "n": 1467,
+          "visitors": 1308,
           "depth": 42,
           "secs": 12,
-          "measured": 1272
+          "measured": 1275
         },
         {
           "key": "/casting.html",
@@ -3556,7 +3592,7 @@
         },
         {
           "key": "/about.html",
-          "n": 370,
+          "n": 371,
           "visitors": 318,
           "depth": 71,
           "secs": 14,
@@ -3580,11 +3616,11 @@
         },
         {
           "key": "/reading.html",
-          "n": 134,
-          "visitors": 118,
+          "n": 135,
+          "visitors": 119,
           "depth": 32,
           "secs": 10,
-          "measured": 124
+          "measured": 125
         },
         {
           "key": "/casting",
@@ -3668,7 +3704,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 1228
+          "n": 1230
         },
         {
           "key": "/casting.html",
@@ -3692,7 +3728,7 @@
         },
         {
           "key": "/reading.html",
-          "n": 27
+          "n": 28
         },
         {
           "key": "/vision.html",
@@ -3702,7 +3738,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 1021
+          "n": 1023
         },
         {
           "key": "/casting.html",
@@ -3726,7 +3762,7 @@
         },
         {
           "key": "/reading.html",
-          "n": 61
+          "n": 62
         },
         {
           "key": "/vision.html",
@@ -3740,11 +3776,11 @@
         },
         {
           "key": "internal",
-          "n": 1279
+          "n": 1281
         },
         {
           "key": "search",
-          "n": 377
+          "n": 379
         },
         {
           "key": "social",
@@ -3762,11 +3798,11 @@
       "referrers": [
         {
           "key": "schooledthemusical.com",
-          "n": 1279
+          "n": 1281
         },
         {
           "key": "google.com",
-          "n": 339
+          "n": 341
         },
         {
           "key": "facebook.com",
@@ -3850,7 +3886,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 3639
+          "n": 3642
         },
         {
           "key": "CA",
@@ -3877,11 +3913,11 @@
           "n": 7
         },
         {
-          "key": "GB",
-          "n": 4
+          "key": "JP",
+          "n": 5
         },
         {
-          "key": "JP",
+          "key": "GB",
           "n": 4
         },
         {
@@ -3944,7 +3980,7 @@
         },
         {
           "key": "New York City, New York",
-          "n": 274
+          "n": 277
         },
         {
           "key": "Yonkers, New York",
@@ -4014,11 +4050,11 @@
       "devices": [
         {
           "key": "mobile",
-          "n": 2096
+          "n": 2099
         },
         {
           "key": "desktop",
-          "n": 1617
+          "n": 1618
         },
         {
           "key": "tablet",
@@ -4028,11 +4064,11 @@
       "browsers": [
         {
           "key": "Safari",
-          "n": 2217
+          "n": 2219
         },
         {
           "key": "Chrome",
-          "n": 1372
+          "n": 1374
         },
         {
           "key": "Other",
@@ -4054,7 +4090,7 @@
       "systems": [
         {
           "key": "iOS",
-          "n": 1982
+          "n": 1984
         },
         {
           "key": "macOS",
@@ -4062,11 +4098,11 @@
         },
         {
           "key": "Windows",
-          "n": 693
+          "n": 694
         },
         {
           "key": "Android",
-          "n": 134
+          "n": 135
         },
         {
           "key": "Other",
