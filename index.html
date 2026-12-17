@@ -84,22 +84,25 @@
   .video-wrapper iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
 
   /* ---------- AUDIENCE ---------- */
-  .audience-layout{display:grid;grid-template-columns:300px 1fr;gap:2.5rem;align-items:start;}
-  .nps-card{background:var(--bg-lighter);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:2.5rem 2rem 2rem;text-align:center;position:sticky;top:2rem;}
-  .nps-number{font-family:'Instrument Serif',serif;font-size:4.5rem;font-weight:400;color:var(--teal);line-height:1;margin-bottom:.25rem;}
-  .nps-label{font-size:.95rem;color:var(--text-muted);margin-bottom:.15rem;}
-  .nps-n{font-size:.8rem;color:var(--text-dim);margin-bottom:2rem;}
-  .nps-stats{display:flex;justify-content:center;gap:2.5rem;}
-  .nps-stat-number{font-size:1.5rem;font-weight:700;line-height:1.2;}
-  .nps-stat-label{font-size:.75rem;color:var(--text-muted);}
-  .nps-context{font-size:.75rem;color:var(--text-dim);margin-top:1.5rem;line-height:1.5;}
-  .quotes-grid{display:grid;grid-template-columns:1fr;gap:1.25rem;}
-  .quote{padding-left:1.25rem;border-left:3px solid var(--teal);font-style:italic;font-weight:300;font-size:1.05rem;line-height:1.65;color:var(--text-muted);}
-  .quote:nth-child(4n+1){border-color:var(--amber);}
-  .quote:nth-child(4n+2){border-color:var(--teal);}
-  .quote:nth-child(4n+3){border-color:var(--blue);}
-  .quote:nth-child(4n+4){border-color:var(--purple);}
-  .quote strong{color:var(--text);font-weight:500;font-style:normal;}
+  .audience-section .section-inner{max-width:1040px;}
+  .aud-featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;}
+  .aud-feat{display:flex;flex-direction:column;gap:1rem;}
+  .aud-city{font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin:0;}
+  .aud-city.blue,.aud-tag.blue{color:var(--blue);} .aud-city.purple,.aud-tag.purple{color:var(--purple);} .aud-city.pink,.aud-tag.pink{color:var(--pink);}
+  .aud-feat-quote{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:1.875rem;line-height:1.25;color:var(--text-muted);margin:0;}
+  .aud-feat-quote b{color:var(--text);font-weight:400;}
+  .aud-feat-meta{margin:auto 0 0;font-size:.8rem;color:var(--text-muted);}
+  .aud-feat-meta strong{color:var(--text);font-weight:600;}
+  .aud-more{margin-top:5.5rem;}
+  .aud-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;}
+  .aud-card{background:var(--bg-lighter);border-radius:10px;padding:1.4rem 1.5rem;}
+  .aud-card p{margin:0;font-size:1rem;font-weight:300;line-height:1.6;color:var(--text-muted);}
+  .aud-card strong{color:var(--text);font-weight:500;}
+  .aud-card .aud-tag{margin-top:.6rem;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;}
+  .aud-words{margin-top:7rem;text-align:center;}
+  .wordwall{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:1.75rem;row-gap:.4rem;font-family:'Instrument Serif',serif;font-size:16px;line-height:1.15;max-width:900px;margin:0 auto;}
+  .wordwall sup{font-family:'DM Sans',sans-serif;font-size:11px;color:#8b93a1;margin-left:3px;font-style:normal;}
+  .wordwall-note{font-size:.75rem;color:#8b93a1;max-width:860px;margin:3.5rem auto 0;line-height:1.6;}
 
   /* ---------- STILLS ---------- */
   .photos-section{padding:2rem 1.5rem 4rem;}
@@ -213,9 +216,13 @@
   @keyframes bobDown{0%,100%{transform:translateY(0);}50%{transform:translateY(6px);}}
 
   @media(max-width:760px){
-    .audience-layout{grid-template-columns:1fr;}
-    .nps-card{position:static;}
-    .quotes-grid{grid-template-columns:1fr;}
+    .aud-featured,.aud-grid{grid-template-columns:1fr;}
+    .aud-featured{gap:3rem;}
+    .aud-feat-quote{font-size:1.6rem;}
+    .aud-more{margin-top:4rem;}
+    .aud-words{margin-top:5rem;}
+    .wordwall{font-size:11px;column-gap:1rem;}
+    .wordwall-note br,.aud-words .section-summary br{display:none;}
     .photos-grid{grid-template-columns:1fr 1fr;}
     .twoup{grid-template-columns:1fr;}
     .tl .rail{top:0;bottom:0;left:6px;right:auto;width:2px;height:auto;}
@@ -277,30 +284,72 @@
 <!-- 4 · AUDIENCE -->
 <section class="audience-section">
   <div class="section-inner">
-    <p class="section-label reveal">How the SXSW EDU Audience Described Schooled</p>
-    <p class="section-summary reveal">A joyful and celebratory show, wrapped around authentic, unflinching narratives.</p>
-    <div class="audience-layout reveal">
-      <div class="nps-card">
-        <div class="nps-number">67</div>
-        <div class="nps-label">Net Promoter Score</div>
-        <div class="nps-n">n = 96</div>
-        <div class="nps-stats">
-          <div><div class="nps-stat-number">75%</div><div class="nps-stat-label">promoters</div></div>
-          <div><div class="nps-stat-number">69%</div><div class="nps-stat-label">perfect 10</div></div>
-        </div>
-        <div class="nps-context">NPS above 50 is excellent by Bain &amp; Company standards; 70 is world-class. 67 is exceptional for a first reading of a work in development.</div>
+    <p class="section-label reveal">How Audiences Describe Schooled</p>
+    <div class="aud-featured reveal">
+      <div class="aud-feat">
+        <p class="aud-city blue">Austin &middot; March 2026</p>
+        <p class="aud-feat-quote"><b>&ldquo;A musical for our times,</b> from the voice of young people who need to be listened to.&rdquo;</p>
+        <p class="aud-feat-meta"><strong>NPS 67</strong> &middot; 96 responses &middot; Act One</p>
       </div>
-      <div class="quotes-grid">
-        <div class="quote">&ldquo;<strong>A musical for our times,</strong> from the voice of young people who need to be listened to.&rdquo;</div>
-        <div class="quote">&ldquo;<strong>This writer captured the souls of students</strong> hungry for relevancy and action.&rdquo;</div>
-        <div class="quote">&ldquo;It was <strong>funny while also asking very important questions.</strong>&rdquo;</div>
-        <div class="quote">&ldquo;<strong>SO refreshing</strong> that it&rsquo;s not the typical Hollywood disdain and boredom of high school.&rdquo;</div>
-        <div class="quote">&ldquo;Being from Loudoun County, VA &mdash; <strong>this is exactly what we went through.</strong>&rdquo;</div>
-        <div class="quote">&ldquo;I literally cried. <strong>I NEED MORE OF THIS IN MY LIFE!</strong>&rdquo;</div>
-        <div class="quote">&ldquo;It was a <strong>joyful, engaging, and honest perspective</strong> of modern school! You&rsquo;ll smile, laugh, and get teary eyed at how beautiful and real it is!&rdquo;</div>
-        <div class="quote">&ldquo;<strong>A necessary musical</strong> to watch to see how students feel and learn about what they are ACTUALLY thinking.&rdquo;</div>
-        <div class="quote">&ldquo;<strong>The variety of musical styles was incredible!</strong>&rdquo;</div>
+      <div class="aud-feat">
+        <p class="aud-city purple">Pittsburgh &middot; October 2026</p>
+        <p class="aud-feat-quote"><b>&ldquo;A joyous, nuanced musical</b> celebrating the journey from adolescence to adulthood.&rdquo;</p>
+        <p class="aud-feat-meta"><strong>NPS 27</strong> &middot; 30 responses &middot; first full two-act reading</p>
       </div>
+      <div class="aud-feat">
+        <p class="aud-city pink">Boston &middot; December 2026</p>
+        <p class="aud-feat-quote"><b>&ldquo;Powerful statement</b> about education, finding your voice, and trusting our children with difficult truths. <b>Plus some real bangers!&rdquo;</b></p>
+        <p class="aud-feat-meta"><strong>NPS 77</strong> &middot; 44 responses &middot; Act One scenes</p>
+      </div>
+    </div>
+
+    <div class="aud-more">
+      <p class="section-label reveal">More from the Audience</p>
+      <div class="aud-grid reveal">
+      <div class="aud-card"><p>&ldquo;I cried when Nestor said she was proud. <strong>There&rsquo;s real heart in the story.</strong>&rdquo;</p><p class="aud-tag pink">Boston</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>This writer captured the souls of students</strong> hungry for relevancy and action.&rdquo;</p><p class="aud-tag blue">Austin</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>Hard questions asked in an uplifting way</strong> that might change a mind.&rdquo;</p><p class="aud-tag purple">Pittsburgh</p></div>
+      <div class="aud-card"><p>&ldquo;It was a <strong>joyful, engaging, and honest perspective</strong> of modern school! You&rsquo;ll smile, laugh, and get teary-eyed at how beautiful and real it is!&rdquo;</p><p class="aud-tag blue">Austin</p></div>
+      <div class="aud-card"><p>&ldquo;I would describe it as <strong>a musical adaptation of my daily life and struggles.</strong>&rdquo;</p><p class="aud-tag pink">Boston</p></div>
+      <div class="aud-card"><p>&ldquo;There was an extremely strong narrative arc and narrative voice that was <strong>actually driven by the music.</strong>&rdquo;</p><p class="aud-tag purple">Pittsburgh</p></div>
+      <div class="aud-card"><p>&ldquo;Being from Loudoun County, VA &mdash; <strong>this is exactly what we went through.</strong>&rdquo;</p><p class="aud-tag blue">Austin</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>Great message but not Pollyanna.</strong>&rdquo;</p><p class="aud-tag pink">Boston</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>Relevant, moving, and hopeful.</strong>&rdquo;</p><p class="aud-tag blue">Austin</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>SCHOOLED IS WHAT SCHOOL SHOULD BE!</strong>&rdquo;</p><p class="aud-tag blue">Austin</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>Teachers feel seen!</strong>&rdquo;</p><p class="aud-tag pink">Boston</p></div>
+      <div class="aud-card"><p>&ldquo;<strong>I loved the debate in Act 2.</strong> It felt like the most honest conflict, and displayed student fire vs. the world very well.&rdquo;</p><p class="aud-tag purple">Pittsburgh</p></div>
+      </div>
+    </div>
+
+    <div class="aud-words">
+      <p class="section-label reveal">In a Word</p>
+      <p class="section-summary reveal">170 people at three readings described <em>Schooled</em> for us in a sentence or two. <br>These are the words they reached for most.</p>
+      <div class="wordwall reveal">
+      <span style="font-size:1.875em;color:#c3c8d0">empowering<sup>7</sup></span>
+      <span style="font-size:3.375em;color:#fbbf24">inspiring<sup>19</sup></span>
+      <span style="font-size:1.375em;color:#c3c8d0">joyful<sup>3</sup></span>
+      <span style="font-size:3.125em;color:#2dd4bf">relevant<sup>17</sup></span>
+      <span style="font-size:1.75em;color:#c3c8d0">hopeful<sup>6</sup></span>
+      <span style="font-size:2.375em;color:#60a5fa">fun<sup>11</sup></span>
+      <span style="font-size:4em;color:#f1f1f1">current<sup>27</sup></span>
+      <span style="font-size:1.5em;color:#c3c8d0">catchy<sup>4</sup></span>
+      <span style="font-size:2.25em;color:#a78bfa;font-style:italic">thought-provoking<sup>10</sup></span>
+      <span style="font-size:3em;color:#f472b6">powerful<sup>16</sup></span>
+      <span style="font-size:1.625em;color:#c3c8d0">moving<sup>5</sup></span>
+      <span style="font-size:3.125em;color:#fbbf24;font-style:italic">student voice<sup>17</sup></span>
+      <span style="font-size:1.5em;color:#c3c8d0">uplifting<sup>4</sup></span>
+      <span style="font-size:2.375em;color:#2dd4bf">real<sup>11</sup></span>
+      <span style="font-size:1.625em;color:#c3c8d0">necessary<sup>5</sup></span>
+      <span style="font-size:2em;color:#60a5fa">engaging<sup>8</sup></span>
+      <span style="font-size:1.75em;color:#c3c8d0">important<sup>6</sup></span>
+      <span style="font-size:3em;color:#6b7280">Hamilton<sup>16</sup></span>
+      <span style="font-size:1.625em;color:#c3c8d0">beautiful<sup>5</sup></span>
+      <span style="font-size:1.5em;color:#c3c8d0">relatable<sup>4</sup></span>
+      <span style="font-size:1.625em;color:#c3c8d0">high-energy<sup>5</sup></span>
+      <span style="font-size:1.375em;color:#c3c8d0">heartfelt<sup>3</sup></span>
+      <span style="font-size:1.375em;color:#c3c8d0">must-see<sup>3</sup></span>
+      </div>
+      <p class="wordwall-note reveal">Numbers show how many of the 170 descriptions used each word or a close form of it. <br>&ldquo;Current&rdquo; includes &ldquo;today&rdquo; and &ldquo;modern&rdquo;; &ldquo;real,&rdquo; &ldquo;realistic&rdquo; and &ldquo;honest&rdquo;; &ldquo;high-energy,&rdquo; &ldquo;energetic&rdquo; and &ldquo;invigorating.&rdquo;</p>
     </div>
   </div>
 </section>
