@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Casting &mdash; Schooled the Musical</title>
-<meta name="description" content="Casting for Schooled, a new musical by Peter Nilsson. There are no open calls at this time; new calls are posted here when they open.">
+<meta name="description" content="Casting for Schooled, a new musical by Peter Nilsson. Now casting a staged reading in Washington, DC, February 2027.">
 <meta property="og:title" content="Casting — Schooled the Musical">
-<meta property="og:description" content="There are no open calls at this time. New calls for Schooled are posted here when they open.">
+<meta property="og:description" content="Now casting: Washington, DC, February 2027. Rolling submissions.">
 <meta property="og:image" content="images/og-image.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -75,6 +75,7 @@
   .call-jump .jcity{flex:0 0 auto;}
   .call-jump .jdue{flex:0 1 auto;color:var(--amber);font-size:.85rem;font-weight:500;white-space:nowrap;}
   .call-jump .jwhen{flex:0 0 auto;margin-left:auto;color:var(--text-dim);font-size:.85rem;font-weight:300;min-width:7.5rem;text-align:right;}
+  @media(max-width:480px){.call-jump a{flex-wrap:wrap;gap:.1rem 1rem;}.call-jump .jwhen{margin-left:0;min-width:0;text-align:left;flex-basis:100%;}}
   .call-index{margin-top:3rem;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;}
   .call-index .lbl{font-size:.7rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--text-dim);margin-right:.4rem;}
   .call-index a{font-size:.85rem;color:var(--text-muted);text-decoration:none;background:var(--bg-lighter);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:.35rem .9rem;}
@@ -189,28 +190,66 @@
 <div class="wrap">
 
   <!-- ============================================================
-       NO OPEN CALLS (Dec 1, 2026). The Boston (Gather) call block and
-       open-calls row were removed. When a new call opens, restore
-       the <nav class="call-jump"> list and a <section class="call">
-       block (see git history, commit before this change) and delete
-       this notice.
+       CALL LIST  ·  one line per open call. Add an <a> here
+       whenever you add a call block below, pointing at its id.
        ============================================================ -->
-  <div class="none-live">
-    <p class="nl-title">There are no open calls at this time.</p>
-    <p class="nl-text">New calls will be posted on this page when they open. To hear about them first, <a href="dispatches.html">subscribe to the dispatches</a>.</p>
-  </div>
+  <nav class="call-jump">
+    <p class="jump-label">Open calls</p>
+    <a href="#dc-2027"><span class="jcity">Washington, DC</span><span class="jdue">Rolling submissions</span><span class="jwhen">February 2027</span></a>
+  </nav>
 
   <!-- ============================================================
-       CHARACTER BREAKDOWN (Dec 19, 2026). Posted with no open call so
-       Peter can point to it. Boston (Gather) breakdown with NAMT 2027
-       description edits. No call header, creative team, or submission
-       details. When a call opens, add the call block above this.
+       CALL BLOCK  ·  duplicate this entire <section class="call">
+       for each additional open call. Give it a new id, and update
+       the call index above. Closed calls: either delete the block,
+       or swap class "pill open">Open  for  "pill closed">Closed.
        ============================================================ -->
-  <section class="call" id="breakdown">
-    <div class="call-title-row"><h2 class="call-title">Character breakdown</h2></div>
+  <section class="call" id="dc-2027">
+
+    <div class="call-title-row">
+      <h2 class="call-title">Washington, DC &middot; February 2027</h2>
+      <span class="pill open">Now casting</span>
+    </div>
+    <p class="call-line">A one-week engagement for one or two performances at a school in Washington, DC. Classical, hip-hop, Latin, pop, and jazz.</p>
+
+    <dl class="facts">
+      <div class="f"><dt>Project type</dt><dd>Musical theater developmental staged reading of Act One, up to 60 minutes, book in hand</dd></div>
+      <div class="f"><dt>Pay</dt><dd><strong>$500</strong> for the engagement, one or two performances &middot; Equity and non-Equity performers may submit</dd></div>
+      <div class="f"><dt>Cast size</dt><dd>12 &mdash; 3 principals, 9 supporting</dd></div>
+      <div class="f"><dt>Performances</dt><dd>Daytime performances: <strong>Monday, February 8</strong>, with a possible second on <strong>Tuesday, February 9</strong>. Performers must be available for both.</dd></div>
+      <div class="f"><dt>Rehearsals</dt><dd>Tuesday, February 2 &ndash; Sunday, February 7, in Washington, DC. Times to be confirmed.</dd></div>
+      <div class="f"><dt>Preparation</dt><dd>Songs to be prepared in advance of rehearsals. Coaching available.</dd></div>
+      <!-- CREATIVE TEAM · per-call, full-width row. Add a name as the team grows. -->
+      <div class="f team">
+        <dt>Creative team</dt>
+        <dd>
+          <span class="who"><a href="about.html">Peter Nilsson</a>, <span class="r">music, lyrics &amp; book</span></span>
+        </dd>
+      </div>
+      <!-- MUSICAL STYLE · show-level, full-width row below the creative team. -->
+      <div class="f style">
+        <dt>Musical style</dt>
+        <dd>
+          <p>A fusion of styles. The score mixes classical, hip-hop, Latin, pop, and jazz.</p>
+          <p>Actors must be able to navigate contemporary musical theater styles as well as more classical influences. <span class="must">Every role must be able to handle complex rhythm and flow, blending rhythmic dialogue and rap with musical theater.</span></p>
+        </dd>
+      </div>
+    </dl>
+
+    <div class="audition">
+      <h3>To audition</h3>
+      <p>Submit a <strong>resume</strong>, a <strong>headshot</strong>, and a <strong>link to a downloadable video</strong> of 90 seconds or less containing:</p>
+      <ol>
+        <li>An excerpt of any song in your most comfortable range</li>
+        <li>Any rap from &mdash; or in the style of &mdash; <em>Hamilton</em> or <em>In the Heights</em></li>
+      </ol>
+      <p class="send">Send your <strong>resume</strong>, <strong>headshot</strong>, and a <strong>link to the video file</strong> to <a class="mail" data-mail="casting" data-mail-subject="Audition submission &mdash; Schooled (Washington DC, Feb 2027)" href="#">casting [at] schooledthemusical [dot] com</a></p>
+      <p>Submissions are reviewed on a rolling basis.</p>
+    </div>
+
 
     <!-- PRINCIPALS -->
-    <div class="g-principal">
+    <div class="g-principal" id="breakdown" style="scroll-margin-top:70px;">
       <div class="roles-head">
         <h3>Principal roles</h3><span class="count">3</span>
       </div>
@@ -303,6 +342,7 @@
     </div>
 
   </section>
+  <!-- ============ END CALL BLOCK ============ -->
 
 </div>
 
